@@ -1,0 +1,81 @@
+#Linux open source code
+#Invented by - Linus Torvalds
+#Secure and stable
+#Highly customizable
+#Free to use and distribute
+#
+# folder creation, deletion, track where you are
+#cd - change directory - which is ued to navigate between directories in the terminal
+#pwd - present working directory - which is used to display the current directory in the terminal-currentpath
+#mkdir- make directory - you are going a folder/ directory using this command
+#rmdir- remove directory - you are deleting a folder/ directory using this command
+
+#File operations
+#touch - is used to  create a new file
+# cp - copy a file from one location to another
+#mv - move a file from one locatuion to another
+#rm - removing the file from the system
+#ls - list the files and directoories in the current directory
+#cat - it is used to display the content of the file
+#echo - it is used to display a line of text or a variable value in the terminal
+#less - it is used to view the conten
+#head/tail - it is used to view the first few lines or the last few lines of a file
+#vi - it is a text editor that is used to create and edit files in the terminal
+
+# to edit in vi editor
+# press i to enter insert mode
+# press esc to exit insert mode
+# press :w to save the file
+# press :q to quit the editor
+# press :wq to save and quit the editor
+
+ 
+
+
+
+
+# Github
+before we use git - which is a tool, for version used to trace the changes
+and to communicate with github, it lets us to go the previous versions.
+
+Github - it is like store, it contains our repository
+
+# first command - "git init"  which is mandatory thing initialize your folder as repository
+#git add - it will add file to the staging area
+#git add . - it will add all new files to the staging area
+
+#git commit - means saving a snapshot of your project, saving a version
+
+Version -->v1 -> phone, google using only this two i am making payments,
+
+now v1 is stable all payments are working properly and efficiently, 
+
+some other developer or an organisation has developed and another payments application
+
+like paytm,
+
+now our application lets say flipkart, which is usually using phonepay and gpay at v1
+
+we came to know about paytm app also
+
+Lets say paytm is providing huge discounts for the customers,under referalls and first time user
+so that more customer will prefer paytm, if flipkart integrates with paytm for its payments services
+
+#v1 is already working
+Now we want ourb flipkart application to integrate with paytm
+#for that we are considernig version v2
+
+Keeping v1 stable as a main branch,
+
+we are making a new feature for paytm integration
+
+we cant make changes to the existing code directly for we will create feature
+branch and in that branch we will make changes and do testing while if it fails we will go to v1 itself
+
+until v2 becomes stable.
+
+
+
+
+
+
