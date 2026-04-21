@@ -74,6 +74,58 @@ branch and in that branch we will make changes and do testing while if it fails 
 
 until v2 becomes stable.
 
+v1 - with phone pay and gpay which is already a stable payments options 
+for a flipkar app
+v2 - we need to integrate one more payments service which is paytm app, once
+development done but failed in production/live
+
+previous stable will become to live
+
+gitinit - which initialise your repository'/ your folder
+
+git status - used to show the current status of your project, 
+like which files are changed
+which are staged
+which are untracked
+
+git add filename - only stages that particular file
+
+git add . meand stages all the files in that folder
+
+at this changes have made to the file only but they are not committed yet.
+
+For commit changes we use
+
+git commit -m "with message, (my first commit),(like paytm integration phase1)"
+
+commit means - creates a snapshot of your staged changes
+
+git pull origin main - gets the repo from github
+(github-->localmachine) 
+
+git push origin main - pushing your project from local machine to git hub
+(local machine --> github)
+
+about 
+origin - your main remote repo
+main is main branch / stable one
+
+# about branching 
+
+git branch - shows all branches in your repo
+
+creating a branch
+git branch feature 1 
+git checkout feature1
+
+
+once the changes were done,
+we will merge the branch with main branch
+
+git merge feature1
+
+
+
 
 
 
